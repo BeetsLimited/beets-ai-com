@@ -550,7 +550,7 @@ Reuse terms: https://beets-ai.com/about/
 - Subject: 科學
 - Theme: D (用 AI 探究香港)
 - Audience: teachers (教師), students (學生)
-- Version: 1.0
+- Version: 1.1
 - Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.13; EDBCM No. 156/2026, Annex II IV. 3) Learning and Teaching Chapter; 《中小學數字教育發展藍圖》, Executive Summary, Specific Indicators
 
 ### S1-S3 science: air quality by district — checking what an AI says against the official readings (three things in one sentence, three columns, four items to verify, one verdict)
@@ -561,7 +561,7 @@ Reuse terms: https://beets-ai.com/about/
 - Subject: Science
 - Theme: D (用 AI 探究香港)
 - Audience: teachers (教師), students (學生)
-- Version: 1.0
+- Version: 1.1
 - Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.13; EDBCM No. 156/2026, Annex II IV. 3) Learning and Teaching Chapter; Blueprint for Digital Education Development in Primary and Secondary Schools, Executive Summary, Specific Indicators
 
 ### P4-S6 all subjects: exit tickets an AI cannot answer for you — one sheet, three lines, two minutes, five question types, four piles
