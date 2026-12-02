@@ -5,6 +5,8 @@
   "size": "1280*720",
   "model": "wan2.5-t2i-preview",
   "prompts": {
+    "country-park-species-record-ai-check": "Three simple faceless Hong Kong upper-primary pupils in plain sportswear crouching beside a simple country park footpath, one holding a plain blank pale clipboard and a plain deep red pen and looking down at it, another pointing at a plain green bush beside the path, simple trees and a pale path behind them. Nothing written anywhere.",
+    "district-air-quality-official-readings-ai-check": "Three simple faceless Hong Kong junior secondary pupils in plain school uniform sitting around one plain pale table, one plain blank pale sheet of paper lying flat on the table with a plain deep red pen beside it, one pupil looking up towards a plain window. Plain pale wall behind, no screens, nothing written anywhere.",
     "one-term-ai-education-plan": "Two simple faceless school leaders standing together against a plain pale wall, seen from behind, one holding a plain deep red folder and the other a plain royal blue folder, with a plain table to one side. Nothing written anywhere.",
     "campus-plant-truth-check": "Two simple faceless primary pupils kneeling beside a potted plant on a pale window sill, one holding a magnifying glass up to a leaf. A deep red plant pot and a royal blue watering can. Plain pale wall, nothing written anywhere.",
     "deepfake-response-game": "Three simple faceless secondary pupils sitting together around a plain pale table, one holding up a plain deep red card and looking uncertain while the others listen. A royal blue phone lies face-down on the table. Plain bright room, nothing written anywhere.",
