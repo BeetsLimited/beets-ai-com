@@ -121,6 +121,12 @@
       "publishes": 1,
       "version": "1.0"
     },
+    "country-park-species-record-ai-check": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "publishes": 1,
+      "version": "1.0"
+    },
     "cross-subject-ai-coverage-audit": {
       "published": "2026-10-15",
       "modified": "2026-10-17",
@@ -138,6 +144,12 @@
       "modified": "2026-10-17",
       "publishes": 16,
       "version": "2.5"
+    },
+    "district-air-quality-official-readings-ai-check": {
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "publishes": 1,
+      "version": "1.0"
     },
     "exit-tickets-ai-cannot-answer": {
       "published": "2026-11-19",

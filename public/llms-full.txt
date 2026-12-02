@@ -454,6 +454,28 @@ Reuse terms: https://beets-ai.com/about/
 - Version: 1.0
 - Sources: Blueprint for Digital Education Development in Primary and Secondary Schools, p.2; Supplement I: AI Literacy Learning Framework for Primary and Secondary Schools, p.1-4; Supplement II: Guide to Using AI in Teaching in Primary and Secondary Schools, p.2-4; EDBCM No. 156/2026（附錄一 第 3、4 節；附錄二 教師資訊包 四. 重要訊息 4 學生篇）
 
+### P4–P6 科學：郊野公園物種——自己的野外紀錄對比 AI 的辨識（四項紀錄、三項特徵、四項對比、一句判定）
+- URL: https://beets-ai.com/resources/country-park-species-record-ai-check/
+- Language: zh-HK
+- Description: 學生先在野外記下四項：日期與時間、地點（只寫郊野公園或郊遊徑的正式名稱與路徑分段）、天氣與環境、看到甚麼（數量、位置、行為）；再寫三項可觀察特徵（與手掌或硬幣比較的大小、顏色與紋理、形態或行為），寫好時間由學生自己填。然後把同一段描述或同一張照片交給校方已指定的工具，不給地點、不給日期，抄下四格；逐項對比名稱層級、特徵是否吻合、紀錄是否足夠、地點與季節是否合理，並記來源有或沒有，最後寫一句三級判定。
+- Stage: P4-P6
+- Subject: 科學
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.7
+
+### P4-P6 science: country park species — our own field record against an AI identification (four field items, three features, four comparisons, one verdict)
+- URL: https://beets-ai.com/en/resources/country-park-species-record-ai-check/
+- Language: en
+- Description: In the field pupils record four things: the date and time, the place (only the official name of the country park or trail and the section of the route), the weather and surroundings, and what they saw (how many, where, what it was doing). Back in the classroom they write three observable features before the tool is asked anything — size compared with a palm or a coin, colour and texture, and shape or behaviour — and fill in the time they finished writing. They then give the same description or the same photograph to the school-approved tool, withholding the place and the date, and copy four cells; compare name level, whether the features match, whether the record is enough, and whether the place and season are plausible, item by item; record whether a source is given at all; and finish with one verdict at one of three levels.
+- Stage: P4-P6
+- Subject: Science
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.7
+
 ### P1–S6 跨科 AI 素養覆蓋審核表：哪一科教哪個學習範疇，缺口在哪裡
 - URL: https://beets-ai.com/resources/cross-subject-ai-coverage-audit/
 - Language: zh-HK
@@ -519,6 +541,28 @@ Reuse terms: https://beets-ai.com/about/
 - Audience: teachers (教師)
 - Version: 2.5
 - Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.14
+
+### S1–S3 科學：分區空氣質素——把 AI 說的等級對上官方讀數（一句三項、三欄讀數、四項核對、一句判定）
+- URL: https://beets-ai.com/resources/district-air-quality-official-readings-ai-check/
+- Language: zh-HK
+- Description: 學生寫一句可核實的空氣質素句子，三項缺一不可：十八區其中一區（或監測站所在的地區）、一個時段（日期加小時或日期加全日）、一個指標（空氣質素健康指數或某一污染物濃度）。然後由政府部門的公布抄下三欄：來源、分區與監測站、時段與單位。再把同一句原文問工具一次，抄下五格；逐項核對分區、時段、指標與單位、表述，另加來源一項，最後寫一句三級判定、指出最影響結論的一項，並寫一條界線。
+- Stage: S1-S3
+- Subject: 科學
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.13; EDBCM No. 156/2026, Annex II IV. 3) Learning and Teaching Chapter; 《中小學數字教育發展藍圖》, Executive Summary, Specific Indicators
+
+### S1-S3 science: air quality by district — checking what an AI says against the official readings (three things in one sentence, three columns, four items to verify, one verdict)
+- URL: https://beets-ai.com/en/resources/district-air-quality-official-readings-ai-check/
+- Language: en
+- Description: Pupils write one checkable sentence about air quality with three things in it, none optional: one of the eighteen districts (or the district a monitoring station sits in), one time slot (a date with an hour, or a date with a whole day), and one indicator (the Air Quality Health Index, or the concentration of one pollutant). They then copy three columns out of the government publication: the source, the district and station, and the time slot with its unit. They put the same sentence, unchanged, to the tool once and copy five cells; verify district, time slot, indicator and unit, and how the figure is described, item by item; record whether a source is given at all; and finish with one verdict at one of three levels, naming the item that matters most and setting one boundary.
+- Stage: S1-S3
+- Subject: Science
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.13; EDBCM No. 156/2026, Annex II IV. 3) Learning and Teaching Chapter; Blueprint for Digital Education Development in Primary and Secondary Schools, Executive Summary, Specific Indicators
 
 ### P4-S6 all subjects: exit tickets an AI cannot answer for you — one sheet, three lines, two minutes, five question types, four piles
 - URL: https://beets-ai.com/en/resources/exit-tickets-ai-cannot-answer/
