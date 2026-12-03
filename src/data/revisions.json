@@ -37,6 +37,12 @@
       "publishes": 2,
       "version": "1.1"
     },
+    "ai-image-landmark-accuracy-check": {
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "publishes": 1,
+      "version": "1.0"
+    },
     "ai-lesson-observation-protocol": {
       "published": "2026-10-28",
       "modified": "2026-10-28",
@@ -354,6 +360,12 @@
       "modified": "2026-11-06",
       "publishes": 2,
       "version": "1.1"
+    },
+    "place-name-pronunciation-ai-check": {
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "publishes": 1,
+      "version": "1.0"
     },
     "process-rubric-reasoning-not-artefact": {
       "published": "2026-11-24",
