@@ -696,6 +696,28 @@ Reuse terms: https://beets-ai.com/about/
 - Version: 2.6
 - Sources: 《中小學應用人工智能教學指南》, p.2-3; 《中小學應用人工智能教學指南》, pp.2-5 and 2-7
 
+### S4-S6 Humanities: our region — reading an official document critically
+- URL: https://beets-ai.com/en/resources/gba-official-document-critical-reading/
+- Language: en
+- Description: Pupils first establish four facts about a document — who published it, its title, when it was published and what it covers — and change document if one of the four cannot be written. They then copy one sentence word for word (thirty characters at most), write one sentence of their own understanding and circle one thing to look up; work through four reading points answering only yes or no; and finish with one verdict at one of three levels, one gap and one boundary.
+- Stage: S4-S6
+- Subject: Humanities
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.20; AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.21
+
+### S4–S6 人文：我們所在的地區——批判地閱讀大灣區官方文件
+- URL: https://beets-ai.com/resources/gba-official-document-critical-reading/
+- Language: zh-HK
+- Description: 學生先確認一份文件的四項身份——發布機關、文件名稱、發布日期、涵蓋範圍，四項缺一即換一份；再逐字抄一句（上限三十字）、寫一句自己的理解、圈一項須查證；然後做四項閱讀重點，只寫「有」或「沒有」；最後寫一句三級判定、指出哪一項最影響結論，並寫一句缺口與一條界線。
+- Stage: S4-S6
+- Subject: 人文
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.20; 《中小學人工智能素養學習架構（應用場景示例）》, p.21
+
 ### P4-S6 cross-subject: group thinking roles in an AI task — asker, checker, challenger, recorder
 - URL: https://beets-ai.com/en/resources/group-thinking-roles-in-ai-task/
 - Language: en
@@ -739,6 +761,28 @@ Reuse terms: https://beets-ai.com/about/
 - Audience: teachers (教師), students (學生)
 - Version: 1.1
 - Sources: 《中小學人工智能素養學習架構》, p.1-4; 《中小學應用人工智能教學指南》, p.2-4; 《中小學人工智能素養學習架構（應用場景示例）》, p.13
+
+### S1-S3 Humanities: reclamation and the harbour — dating a claim against official plans
+- URL: https://beets-ai.com/en/resources/harbour-reclamation-map-year-ai-check/
+- Language: en
+- Description: Pupils choose a stretch of coast and write three details; they record four items from each of two official maps or plans of different periods, at least one of them an older official survey map; they put one question to the tool word for word as written and copy the year, the scope and the wording it gives; they cross-check three items and one source item, marking each the same or different; and they finish with one timeline sentence and one boundary.
+- Stage: S1-S3
+- Subject: Humanities
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.14; AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.8; Circular 156/2026, Annex I, 4
+
+### S1–S3 人文：填海與維港——以官方圖則核對年份
+- URL: https://beets-ai.com/resources/harbour-reclamation-map-year-ai-check/
+- Language: zh-HK
+- Description: 學生選一段海岸，記三項地點資料；取兩張不同年代的官方地圖或圖則各記四項，其中一張須為較舊年代的官方測繪地圖；把那段海岸寫成一句問題原句輸入工具，抄下年份、範圍與表述；三項核對加一項來源檢查，逐項寫「同」或「不同」；最後寫一句時間線與一條界線。
+- Stage: S1-S3
+- Subject: 人文
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.14; 《中小學人工智能素養學習架構（應用場景示例）》, p.8; Circular 156/2026, Annex I, 4
 
 ### S1-S6 ICT: hidden-instruction safety drill — when a prompt carries more than you wrote
 - URL: https://beets-ai.com/en/resources/hidden-instruction-safety-drill/
@@ -827,6 +871,28 @@ Reuse terms: https://beets-ai.com/about/
 - Audience: teachers (教師), students (學生)
 - Version: 1.0
 - Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.7; EDBCM No. 156/2026, Annex II IV. 4) Student Chapter; EDBCM No. 156/2026, Annex I section 4; Primary Information and Technology Curriculum Framework (AI component, pilot edition)
+
+### S1-S3 Science: where our electricity comes from — reading the official energy mix
+- URL: https://beets-ai.com/en/resources/hk-electricity-fuel-mix-ai-check/
+- Language: en
+- Description: Pupils turn a question about where Hong Kong's electricity comes from into one checkable sentence and write three details; they copy three columns from the official energy statistics — source, year and period, unit and definition; they put the sentence to the tool as written and copy the share, year, fuel classification, unit and wording; they cross-check four items plus one source item, marking each the same or different; and they finish with one statement at one of three levels, naming the item that differs, plus one boundary.
+- Stage: S1-S3
+- Subject: Science
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.7; Circular 156/2026, Annex II, 3; Blueprint for Digital Education Development in Primary and Secondary Schools, exec summary, overall objective 1
+
+### S1–S3 科學：電力從何而來——閱讀官方能源組合
+- URL: https://beets-ai.com/resources/hk-electricity-fuel-mix-ai-check/
+- Language: zh-HK
+- Description: 學生把一條關於香港的電從哪裡來的問題寫成一句可核實的句子，記三項資料；到官方能源統計抄三欄（來源、年份與期間、單位與定義）；把那句原句輸入工具，抄下比例、年份、燃料分類、單位與表述；四項核對加一項來源檢查，逐項寫「同」或「不同」；最後寫一句三級說明、指出哪一項不同，並寫一條界線。
+- Stage: S1-S3
+- Subject: 科學
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.7; Circular 156/2026, Annex II, 3; 《中小學數字教育發展藍圖》, exec summary, overall objective 1
 
 ### S1-S3 Where Hong Kong lives: comparing housing choices with a scoring model
 - URL: https://beets-ai.com/en/resources/hk-housing-figures-ai-check/
@@ -1157,6 +1223,28 @@ Reuse terms: https://beets-ai.com/about/
 - Audience: teachers (教師), students (學生)
 - Version: 1.8
 - Sources: 《中小學人工智能素養學習架構》, p.1-8; 《中小學人工智能素養學習架構（應用場景示例）》, p.4
+
+### S1-S3 Humanities: old buildings with new uses — checking four claims an AI makes
+- URL: https://beets-ai.com/en/resources/old-building-revitalisation-case-check/
+- Language: en
+- Description: Pupils choose a building that has changed from an old use to a new one and write three details; they ask a tool four questions and copy each answer as it stands; they find the matching line in an official record, copy the department, the document title and the year, and mark each item matching, not matching or not verifiable; they finish with one verdict at one of three levels, one remark and one boundary.
+- Stage: S1-S3
+- Subject: Humanities
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.14; AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.8; Blueprint for Digital Education Development in Primary and Secondary Schools, exec summary, Supp. I note
+
+### S1–S3 人文：舊建築的新用途——核對 AI 說法的四項資料
+- URL: https://beets-ai.com/resources/old-building-revitalisation-case-check/
+- Language: zh-HK
+- Description: 學生選一幢由舊用途改為新用途的建築，寫三項資料；向工具問四項並逐項照抄；到官方紀錄找對應記載，抄下部門、文件名稱與年份，寫「相符」「不符」或「無法核實」；最後寫一句三級判定、指出哪一項，並寫一句評議與一條界線。
+- Stage: S1-S3
+- Subject: 人文
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.14; 《中小學人工智能素養學習架構（應用場景示例）》, p.8; 《中小學數字教育發展藍圖》, exec summary, Supp. I note
 
 ### One-term AI education plan: editable planning template with a completed school example (P1-S3)
 - URL: https://beets-ai.com/en/resources/one-term-ai-education-plan/

@@ -187,6 +187,12 @@
       "publishes": 17,
       "version": "2.6"
     },
+    "gba-official-document-critical-reading": {
+      "published": "2026-12-04",
+      "modified": "2026-12-04",
+      "publishes": 1,
+      "version": "1.0"
+    },
     "group-thinking-roles-in-ai-task": {
       "published": "2026-11-26",
       "modified": "2026-11-26",
@@ -198,6 +204,12 @@
       "modified": "2026-11-21",
       "publishes": 2,
       "version": "1.1"
+    },
+    "harbour-reclamation-map-year-ai-check": {
+      "published": "2026-12-04",
+      "modified": "2026-12-04",
+      "publishes": 1,
+      "version": "1.0"
     },
     "hidden-instruction-safety-drill": {
       "published": "2026-10-17",
@@ -220,6 +232,12 @@
     "hk-climate-observatory-records-ai-check": {
       "published": "2026-11-27",
       "modified": "2026-11-27",
+      "publishes": 1,
+      "version": "1.0"
+    },
+    "hk-electricity-fuel-mix-ai-check": {
+      "published": "2026-12-04",
+      "modified": "2026-12-04",
       "publishes": 1,
       "version": "1.0"
     },
@@ -312,6 +330,12 @@
       "modified": "2026-10-17",
       "publishes": 9,
       "version": "1.8"
+    },
+    "old-building-revitalisation-case-check": {
+      "published": "2026-12-04",
+      "modified": "2026-12-04",
+      "publishes": 1,
+      "version": "1.0"
     },
     "one-term-ai-education-plan": {
       "published": "2026-10-08",
