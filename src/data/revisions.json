@@ -157,6 +157,12 @@
       "publishes": 4,
       "version": "1.3"
     },
+    "district-sports-facilities-field-map-check": {
+      "published": "2026-12-05",
+      "modified": "2026-12-05",
+      "publishes": 1,
+      "version": "1.0"
+    },
     "exit-tickets-ai-cannot-answer": {
       "published": "2026-11-19",
       "modified": "2026-11-21",
@@ -388,6 +394,12 @@
     "place-name-pronunciation-ai-check": {
       "published": "2026-12-03",
       "modified": "2026-12-03",
+      "publishes": 1,
+      "version": "1.0"
+    },
+    "post-s6-pathways-official-figures-ai-check": {
+      "published": "2026-12-05",
+      "modified": "2026-12-05",
       "publishes": 1,
       "version": "1.0"
     },
