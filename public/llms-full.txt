@@ -586,6 +586,28 @@ Reuse terms: https://beets-ai.com/about/
 - Version: 1.3
 - Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.13; EDBCM No. 156/2026, Annex II IV. 3) Learning and Teaching Chapter; Blueprint for Digital Education Development in Primary and Secondary Schools, Executive Summary, Specific Indicators
 
+### P4–P6 體育：一區有甚麼——社區康體設施的實地繪圖與核對（四項紀錄、一張簡圖、四格工具記錄、三欄對照）
+- URL: https://beets-ai.com/resources/district-sports-facilities-field-map-check/
+- Language: zh-HK
+- Description: 學生先在實地記錄一段路的康體設施四項（種類、相對位置、數量或場地數、開放安排），再畫一張不依軟件、不畫比例尺的簡圖；然後只問工具「這一區有甚麼類別」並記四格；最後做三欄對照與四項對比，寫一句三級判定與一條界線。
+- Stage: P4-P6
+- Subject: 體育
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.11; EDBCM No. 156/2026, Annex II (Digital Education Teacher Information Pack), section 4
+
+### P4-P6 PE: what is in this district — mapping and checking community sports facilities (four records, one sketch, four tool records, three columns)
+- URL: https://beets-ai.com/en/resources/district-sports-facilities-field-map-check/
+- Language: en
+- Description: Pupils record four things about the sports facilities along one stretch of path (type, position as a relative description, how many, and opening arrangement), draw a sketch with no software and no scale, put one question about types to the tool and fill four boxes, then run a three-column comparison and a four-item contrast before writing one verdict and one boundary.
+- Stage: P4-P6
+- Subject: Physical Education
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.11; EDBCM No. 156/2026, Annex II (Digital Education Teacher Information Pack), section 4
+
 ### P4-S6 all subjects: exit tickets an AI cannot answer for you — one sheet, three lines, two minutes, five question types, four piles
 - URL: https://beets-ai.com/en/resources/exit-tickets-ai-cannot-answer/
 - Language: en
@@ -1443,6 +1465,28 @@ Reuse terms: https://beets-ai.com/about/
 - Audience: teachers (教師), students (學生)
 - Version: 1.0
 - Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.5; Chinese Language Curriculum Guide (P1-6) 2023, s.1.2 (3)
+
+### S4-S6 cross-subject: after secondary school — what the official figures say (four items of data identity, a three-column check, one gap)
+- URL: https://beets-ai.com/en/resources/post-s6-pathways-official-figures-ai-check/
+- Language: en
+- Description: Pupils write one sentence about where graduates go after secondary school and put it to the tool, recording four boxes; they then write the four items of data identity for one set of official figures, run a three-column check item by item, and finish with one verdict from three, one reason and one gap.
+- Stage: S4-S6
+- Subject: Cross-curricular
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.19; Blueprint for Digital Education Development in Primary and Secondary Schools, Executive Summary, closing paragraph; EDBCM No. 156/2026, Annex II (Digital Education Teacher Information Pack), section 4
+
+### S4–S6 全科／跨科：中學之後——官方數據說了甚麼（四項數據身份、三欄核對、一句缺口）
+- URL: https://beets-ai.com/resources/post-s6-pathways-official-figures-ai-check/
+- Language: zh-HK
+- Description: 學生寫一句「中學畢業之後去向」的說法，先問工具並記四格；再為官方統計寫齊四項數據身份（發布機關與統計名稱、年份、表號或頁面名稱、定義與涵蓋範圍）；然後做三欄核對，逐項判斷相符、不符或口徑不同；最後寫一句三級判定、一句理由與一句缺口。
+- Stage: S4-S6
+- Subject: 全科／跨科
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.19; Blueprint for Digital Education Development in Primary and Secondary Schools, Executive Summary, closing paragraph; EDBCM No. 156/2026, Annex II (Digital Education Teacher Information Pack), section 4
 
 ### S1-S6 cross-subject: a process rubric that judges the thinking, not the artefact
 - URL: https://beets-ai.com/en/resources/process-rubric-reasoning-not-artefact/
