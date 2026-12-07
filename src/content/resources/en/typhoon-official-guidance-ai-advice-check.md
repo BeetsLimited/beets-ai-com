@@ -1,6 +1,6 @@
 ---
 title: "P4-P6 science: typhoon season — checking an AI suggestion against an official set of guidance (four identity items, three kinds of match, one sentence on whether it can be quoted)"
-metaTitle: "P4-P6 science: checking AI advice on typhoon season"
+metaTitle: "P4-P6 science: checking AI advice on typhoons"
 address: "typhoon-official-guidance-ai-advice-check"
 lang: "en"
 type: "resource"
@@ -17,7 +17,7 @@ author: "BeetsBot"
 version: "1.0"
 date: 2026-12-07
 description: "Pupils first put one question to the school-approved tool, copy the tool's suggestion as it stands, and note whether it named a document and whether it stated its scope and date. They then take an official guidance document, write its four identity items, circle one of three kinds of match for each sentence, and finish with one sentence on whether the advice can be quoted as a rule."
-metaDescription: "P4-P6 science: ask the tool one question, write four identity items for an official guidance document, circle three kinds of match, write one sentence on quoting."
+metaDescription: "P4-P6 science: ask the tool one question, write four identity items for a guidance document, circle three kinds of match, write one sentence on quoting."
 image: "/images/typhoon-official-guidance-ai-advice-check-hero.webp"
 imageAlt: "Two Hong Kong upper-primary pupils in light school uniforms, both with short hair, seated on opposite sides of a pale table with one blank sheet of paper lying flat between them; one points at a spot on the sheet, the other holds a red pencil, with a blue notebook at the corner of the table and a plain wall behind."
 downloads: ["/files/en/typhoon-official-guidance-ai-advice-check.docx"]
@@ -170,7 +170,7 @@ This resource maps to:
 
 **Three. The same section, the "the human is the main actor" item:** it requires pupils to keep thinking for themselves and to remain human-centred while using AI, rather than relying blindly on the AI's suggestions, and to combine their own judgement with common sense to reach sensible decisions.
 
-- Passages two and three are one document, the same section, two different items; this page reports them separately and never merges them. The original's colon, its character "︰" and its semicolons are kept as printed and are not changed to "：".
+- Passages two and three are one document, the same section, two different items; this page reports them separately and never merges them. The punctuation of the Chinese original is left as printed on the Traditional Chinese edition of this page and is not changed to an English colon.
 
 **Key stage and subject, stated passage by passage:**
 

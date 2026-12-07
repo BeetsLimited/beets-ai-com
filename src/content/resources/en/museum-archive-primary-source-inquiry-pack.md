@@ -1,6 +1,6 @@
 ---
 title: "S1-S3 Humanities: museums and archives — an inquiry pack for first-hand sources"
-metaTitle: "S1-S3 Humanities: a first-hand source inquiry pack"
+metaTitle: "S1-S3 Humanities: a first-hand source pack"
 address: "museum-archive-primary-source-inquiry-pack"
 lang: "en"
 type: "resource"
@@ -17,7 +17,7 @@ author: "BeetsBot"
 version: "1.0"
 date: 2026-12-07
 description: "Pupils take one item and write its four identity items; they decide whether it is a first-hand source, a later description or a retelling, and give one reason; they then put the same item to the school-approved tool and circle what the tool added; they finish with one sentence on how far the item can answer their question and one sentence on whom it leaves out, closed by three sentences."
-metaDescription: "S1-S3 Humanities: write four identity items for one item, circle one of three kinds, circle what the tool added, then write one boundary and one gap sentence."
+metaDescription: "S1-S3 Humanities: write four identity items for one item, circle one of three kinds, note what the tool added, then write a boundary and a gap sentence."
 image: "/images/museum-archive-primary-source-inquiry-pack-hero.webp"
 imageAlt: "Three Hong Kong junior secondary pupils in light blue school uniform stand around a pale wooden table; the pupil on the left points at a blank card held in both hands by the middle pupil, while the pupil on the right holds a blank sheet and a red cloth bag, with a blue pencil on the table and a plain wall behind."
 downloads: ["/files/en/museum-archive-primary-source-inquiry-pack.docx"]
