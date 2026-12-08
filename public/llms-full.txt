@@ -454,6 +454,28 @@ Reuse terms: https://beets-ai.com/about/
 - Version: 1.1
 - Sources: Supplement I: AI Literacy Learning Framework for Primary and Secondary Schools, p.1-4; Blueprint for Digital Education Development in Primary and Secondary Schools, p.2; Supplement II: Guide to Using AI in Teaching in Primary and Secondary Schools, pp.2-2 to 2-5; EDBCM No. 156/2026
 
+### S1–S3 視覺藝術：本月城中活動——核實指南
+- URL: https://beets-ai.com/resources/city-arts-events-info-verification-pack/
+- Language: zh-HK
+- Description: 學生用校方已指定的工具整理六項活動資料，逐項照抄；逐項對回官方頁面，圈「一致」「已改」或「官方頁面沒有寫」；為三項會變的資料各寫查詢日期與官方頁面名稱；最後看一件展品，寫一張四項評賞卡。
+- Stage: S1-S3
+- Subject: 視覺藝術
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.16; 視覺藝術科課程指引, 3.2.3; 視覺藝術科課程指引, 3.6.2
+
+### S1-S3 Visual Arts: what is on in our city this month — a verification guide
+- URL: https://beets-ai.com/en/resources/city-arts-events-info-verification-pack/
+- Language: en
+- Description: Pupils use the school-approved tool to gather six details about one event and copy each one as it stands; they check each item against the official page and circle consistent, changed or not stated; they date the three details that change; and they write a four-part appreciation card about one exhibit.
+- Stage: S1-S3
+- Subject: Visual Arts
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.16; 視覺藝術科課程指引, 3.2.3; 視覺藝術科課程指引, 3.6.2
+
 ### S1–S6 視覺藝術：課堂 AI 流程中的版權與知識產權——四個環節、五個判斷、一頁使用聲明
 - URL: https://beets-ai.com/resources/copyright-ip-student-checklist/
 - Language: zh-HK
@@ -1210,7 +1232,7 @@ Reuse terms: https://beets-ai.com/about/
 - Subject: Humanities
 - Theme: D (用 AI 探究香港)
 - Audience: teachers (教師), students (學生)
-- Version: 1.0
+- Version: 1.1
 - Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.14; AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.8
 
 ### S1–S3 人文：博物館與檔案館——一手資料探究包
@@ -1221,7 +1243,7 @@ Reuse terms: https://beets-ai.com/about/
 - Subject: 人文
 - Theme: D (用 AI 探究香港)
 - Audience: teachers (教師), students (學生)
-- Version: 1.0
+- Version: 1.1
 - Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.14; 《中小學人工智能素養學習架構（應用場景示例）》, p.8
 
 ### S1-S3 Music: listening and remix pack (describe and rework a musical idea)
@@ -2156,7 +2178,7 @@ Reuse terms: https://beets-ai.com/about/
 - Subject: Science
 - Theme: B (安全及負責任使用 AI)
 - Audience: teachers (教師), students (學生)
-- Version: 1.0
+- Version: 1.1
 - Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.7; Primary Information and Technology Curriculum Framework (AI component, pilot edition), 學生必須
 
 ### P4–P6 科學：颱風季節——以官方指引核對 AI 的建議（四項指引身份、三類對照、一句可否引用）
@@ -2167,7 +2189,7 @@ Reuse terms: https://beets-ai.com/about/
 - Subject: 科學
 - Theme: B (安全及負責任使用 AI)
 - Audience: teachers (教師), students (學生)
-- Version: 1.0
+- Version: 1.1
 - Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.7; Primary Information and Technology Curriculum Framework (AI component, pilot edition), 學生必須
 
 ### S1-S6 English: the language of uncertainty — confident or tentative
