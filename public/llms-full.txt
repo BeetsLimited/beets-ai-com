@@ -1510,6 +1510,28 @@ Reuse terms: https://beets-ai.com/about/
 - Version: 1.0
 - Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.5; Chinese Language Curriculum Guide (P1-6) 2023, s.1.2 (3)
 
+### S4-S6 Mathematics: an ageing population — reading the change, honestly
+- URL: https://beets-ai.com/en/resources/population-ageing-share-percentage-point-check/
+- Language: en
+- Description: Pupils copy three columns from one official data table, work out a share and a difference in percentage points, sort each pair of years into one of three kinds of gap, write one four-part honest sentence, and check a tool's rewrite of it item by item.
+- Stage: S4-S6
+- Subject: Mathematics
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.18; 數學課程及評估指引（中四至中六）, 1.2
+
+### S4–S6 數學：人口老齡化——如實地閱讀變化
+- URL: https://beets-ai.com/resources/population-ageing-share-percentage-point-check/
+- Language: zh-HK
+- Description: 學生用同一份官方數據表抄三欄數字，算長者人口比例與相差多少個百分點，分三類差距，寫一句四項齊備的如實描述，再用工具改寫並逐項核對。
+- Stage: S4-S6
+- Subject: 數學
+- Theme: D (用 AI 探究香港)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: 《中小學人工智能素養學習架構（應用場景示例）》, p.18; 數學課程及評估指引（中四至中六）, 1.2
+
 ### S4-S6 cross-subject: after secondary school — what the official figures say (four items of data identity, a three-column check, one gap)
 - URL: https://beets-ai.com/en/resources/post-s6-pathways-official-figures-ai-check/
 - Language: en

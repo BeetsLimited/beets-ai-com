@@ -2,7 +2,7 @@
 title: "S4-S6 Mathematics: an ageing population — reading the change, honestly"
 title_en: "S4-S6 Mathematics: an ageing population — reading the change, honestly"
 metaTitle: "S4-S6 Maths: an ageing population, read honestly"
-metaDescription: "S4-S6 Mathematics: from one official data table, copy three columns, work two calculations, sort the gaps into three kinds, write one honest sentence, and check one rewrite."
+metaDescription: "S4-S6 Mathematics: copy three columns from one official data table, work two calculations, sort the gaps into three kinds, and check one honest sentence."
 address: "population-ageing-share-percentage-point-check"
 lang: "en"
 type: "resource"
@@ -92,7 +92,7 @@ Write one line of working for each calculation, **without skipping a step**.
 | The share aged 65 and over | population aged 65 and over ÷ total population × 100% | to **one decimal place**, with the note "this is a percentage, not a percentage point" |
 | The difference in percentage points | this year's share − the share of the earlier year the teacher fixed | "+x.x percentage points" or "−x.x percentage points", **never "up x.x%"** |
 
-Three things to hold on to: the unit of the second is percentage points only, and a percentage written there is an error; every line shows the division, the multiplication and the result, with no step skipped; the **increase or decrease** is written in two parts — first the direction (＋ or −), then the size in percentage points — and the difference between a percentage and a percentage point is written down, not merely known.
+Three things to hold on to: the unit of the second is percentage points only, and a percentage written there is an error; every line shows the division, the multiplication and the result, with no step skipped; the **increase or decrease** is written in two parts — first the direction (+ or −), then the size in percentage points — and the difference between a percentage and a percentage point is written down, not merely known.
 
 ### Three. Three kinds of gap: mark one per pair of years
 
@@ -156,7 +156,7 @@ Every figure below is a fictional "sample A" or "sample B" and stands for no rea
 | Population aged 65 and over | a sample figure |
 | Total population | a sample figure |
 | The share aged 65 and over | x.x% (this is a percentage, not a percentage point) |
-| The difference | ＋x.x percentage points (or −x.x percentage points) |
+| The difference | +x.x percentage points (or −x.x percentage points) |
 | The kind of gap | the share and the headcount moving opposite ways — the headcount fell while the share rose |
 | Which figure overturns which | the headcount overturns the intuition that a rising share means a rising headcount |
 | One sentence | From sample year A to sample year B the share of older people rose by x.x percentage points; this sentence gives no cause and no remedy. |
