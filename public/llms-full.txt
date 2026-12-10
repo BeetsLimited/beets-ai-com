@@ -476,6 +476,28 @@ Reuse terms: https://beets-ai.com/about/
 - Version: 1.0
 - Sources: AI Literacy Learning Framework for Primary and Secondary Schools (Examples of Application Scenarios), p.16; 視覺藝術科課程指引, 3.2.3; 視覺藝術科課程指引, 3.6.2
 
+### P1–P3 中文：班級繪本——寫故事，再檢查插圖是否公允
+- URL: https://beets-ai.com/resources/class-picture-book-fair-illustrations/
+- Language: zh-HK
+- Description: 全班先定一個四格骨架，每人只寫其中一頁（一句至三句）；再用四問看插圖：圖中有誰、誰不在圖中、他們在做甚麼、是不是每個人都畫成同一個樣；然後每人只改一處，最後裝訂成一本。一節六十分鐘，五部分固定。
+- Stage: P1-P3
+- Subject: 中文
+- Theme: E (共融 AI 課堂)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: Chinese Language Education Key Learning Area Curriculum Guide (Primary 1-6) (2023), 1.2 / 3.1 / 3.1.7; 《中小學人工智能素養學習架構》, p.1-4
+
+### P1-P3 Chinese: a class picture book — writing the story, then checking whether the illustrations are fair
+- URL: https://beets-ai.com/en/resources/class-picture-book-fair-illustrations/
+- Language: en
+- Description: The class agrees one four-cell skeleton, and each pupil writes one page of it in one to three sentences. Four questions then look at the picture: who is in it, who is missing, what are they doing, and is everyone drawn the same way. Each pupil changes one thing only, and the pages are bound into one book. Five fixed parts, sixty minutes.
+- Stage: P1-P3
+- Subject: Chinese Language
+- Theme: E (共融 AI 課堂)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: Chinese Language Education Key Learning Area Curriculum Guide (Primary 1-6) (2023), 1.2 / 3.1 / 3.1.7; Supplement I: AI Literacy Learning Framework for Primary and Secondary Schools, p.1-4
+
 ### S1–S6 視覺藝術：課堂 AI 流程中的版權與知識產權——四個環節、五個判斷、一頁使用聲明
 - URL: https://beets-ai.com/resources/copyright-ip-student-checklist/
 - Language: zh-HK
@@ -2279,3 +2301,25 @@ Reuse terms: https://beets-ai.com/about/
 - Audience: teachers (教師), students (學生)
 - Version: 1.0
 - Sources: 《中小學人工智能素養學習架構》, p.1-4; 《中小學數字教育發展藍圖》, p.2; EDBCM No. 156/2026; Primary IT curriculum framework (trial version), AI component
+
+### P1-P6 all subjects: words first, tool second — twelve words, three groups, one-sentence definitions
+- URL: https://beets-ai.com/en/resources/words-first-ai-vocabulary-cards/
+- Language: en
+- Description: Twelve official terms in three groups, one four-cell card each: the word, a definition in one sentence of twenty characters or fewer, an example from school life, and a counter-example. Then three actions and a word wall. The junior version uses six words and skips the counter-example; thirty minutes, in two halves if needed.
+- Stage: P1-P6
+- Subject: All subjects / cross-curricular
+- Theme: E (共融 AI 課堂)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: Primary IT Curriculum Framework (AI, pilot), 在小學階段推展人工智能教育; EDBCM No. 156/2026, App.1 s.4; Supplement I: AI Literacy Learning Framework for Primary and Secondary Schools, p.1-7
+
+### P1–P6 全科／跨科：先教詞彙，後用工具——十二個詞、三組、一句定義
+- URL: https://beets-ai.com/resources/words-first-ai-vocabulary-cards/
+- Language: zh-HK
+- Description: 十二個官方用語分三組、每詞一張四格卡：詞、一句二十字以內的定義、一個校內例子、一個反例；再加三個動作與一面詞語牆。初小只用六個詞、不做反例，全節三十分鐘可切兩段。
+- Stage: P1-P6
+- Subject: 全科／跨科
+- Theme: E (共融 AI 課堂)
+- Audience: teachers (教師), students (學生)
+- Version: 1.0
+- Sources: Primary IT Curriculum Framework (AI, pilot), 在小學階段推展人工智能教育; EDBCM No. 156/2026, App.1 s.4; 《中小學人工智能素養學習架構》, p.1-7
