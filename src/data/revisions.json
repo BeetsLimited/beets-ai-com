@@ -127,6 +127,12 @@
       "publishes": 1,
       "version": "1.0"
     },
+    "class-picture-book-fair-illustrations": {
+      "published": "2026-12-10",
+      "modified": "2026-12-10",
+      "publishes": 1,
+      "version": "1.0"
+    },
     "copyright-ip-student-checklist": {
       "published": "2026-11-09",
       "modified": "2026-11-09",
@@ -616,6 +622,12 @@
     "vocabulary-of-uncertainty-confident-or-tentative": {
       "published": "2026-11-24",
       "modified": "2026-11-24",
+      "publishes": 1,
+      "version": "1.0"
+    },
+    "words-first-ai-vocabulary-cards": {
+      "published": "2026-12-10",
+      "modified": "2026-12-10",
       "publishes": 1,
       "version": "1.0"
     }
