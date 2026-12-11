@@ -1,6 +1,6 @@
 ---
 title: "P1-P3 Music: rhythm and pattern — a music lesson that teaches an AI idea (no devices)"
-metaTitle: "P1-P3 Music: rhythm and pattern, a no-device AI lesson"
+metaTitle: "P1-P3 Music: rhythm and pattern, no devices"
 title_en: "P1-P3 Music: rhythm and pattern — a music lesson that teaches an AI idea (no devices)"
 address: "rhythm-pattern-ai-concepts-music-lesson"
 lang: "en"
@@ -19,7 +19,7 @@ author: "BeetsBot"
 version: "1.0"
 date: 2026-12-11
 description: "Children hear three rhythm cards, change one beat only, then find that two examples are not enough: three cards, four cells, five parts, one beat changed at a time, sixty minutes, with no devices at all."
-metaDescription: "Three rhythm cards, four cells, five parts, one beat changed at a time, sixty minutes: children hear a rhythm, find the pattern, and see that too few examples give the wrong pattern."
+metaDescription: "Three rhythm cards, four cells, five parts, one beat changed at a time: pupils hear a rhythm and see that too few examples give the wrong pattern."
 image: "/images/rhythm-pattern-ai-concepts-music-lesson-hero.webp"
 imageAlt: "Three completely blank pale cards lie on a dark table, a teacher beside it with a hand raised as if keeping time, and three primary pupils sitting in front of the table copying the motion."
 downloads: ["/files/en/rhythm-pattern-ai-concepts-music-lesson.docx"]
@@ -42,7 +42,7 @@ This page uses a music activity that **uses no devices at all** to make this som
 
 **Three rhythm cards, four cells, five parts and one beat changed at a time, in sixty minutes — all fixed, nothing added or removed.** The page teaches no composition and no music theory, and judges no pupil's timing; what pupils do is hear, tap, change and say, not perform for assessment.
 
-The page can be read at three levels. In **learning and teaching** it is a tiered listening activity, using **tiered support** and spoken **feedback** for the range of pupils. In **values** it exercises **critical thinking**: a pattern found from two examples may not survive the third. In **learning strand** it corresponds to the **basic operating principles** of artificial intelligence — a pattern is found from examples, and too few examples give the wrong pattern. If a school places this page in the digital education part of its **school development plan**, it sits within the policy scope of the Blueprint for Digital Education. It is also a case of **timely and appropriate** choice: the lesson uses feet and hands throughout and brings in no tool, because what it teaches is the idea itself.
+The page can be read at three levels. In **learning and teaching** it is a tiered listening activity, using **tiered support** and spoken **feedback** for the range of pupils. In **values** it exercises **critical thinking**: a pattern found from two examples may not survive the third, and the **reflection** afterwards asks only what too few examples do to a pattern, never how well a pupil played. It is also a case of **timely and appropriate** choice: the lesson uses feet and hands throughout and brings in no tool, because what it teaches is the idea itself. And it holds a line on **professional gatekeeping**: the teacher demonstrates and asks, never grades how accurately a pupil taps, and leaves the judgement for pupils to say. It is also worth saying what the lesson is not: it is not a route to **over-reliance** on a tool, because a class that sees a wrong pattern built from too few examples learns to ask how many examples came first.
 
 ## Learning objectives
 

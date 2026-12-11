@@ -109,6 +109,12 @@
       "publishes": 9,
       "version": "2.0"
     },
+    "branching-rules-hall-game-p1-p3": {
+      "published": "2026-12-11",
+      "modified": "2026-12-11",
+      "publishes": 1,
+      "version": "1.0"
+    },
     "campus-plant-truth-check": {
       "published": "2026-10-08",
       "modified": "2026-10-17",
@@ -454,6 +460,12 @@
     "respond-to-ai-feedback-accept-reject-justify": {
       "published": "2026-11-25",
       "modified": "2026-11-25",
+      "publishes": 1,
+      "version": "1.0"
+    },
+    "rhythm-pattern-ai-concepts-music-lesson": {
+      "published": "2026-12-11",
+      "modified": "2026-12-11",
       "publishes": 1,
       "version": "1.0"
     },

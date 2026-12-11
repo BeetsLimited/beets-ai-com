@@ -1,6 +1,6 @@
 ---
 title: "P1-P3 Physical Education: rules and choices — a branching game in the hall (no devices)"
-metaTitle: "P1-P3 PE: rules and choices — a branching hall game"
+metaTitle: "P1-P3 PE: rules and choices in the hall"
 title_en: "P1-P3 Physical Education: rules and choices — a branching game in the hall (no devices)"
 address: "branching-rules-hall-game-p1-p3"
 lang: "en"
@@ -46,7 +46,7 @@ This page uses a hall game that **uses no devices at all** to make "branching" s
 
 This is a lesson in rules and choices, not in throwing technique: the teacher judges only **who finishes first**, teaches no movement, marks no movement, and records no body data.
 
-The page can be read at three levels. In **learning and teaching** it is a lesson that carries a concept through play, using **tiered support** for the range of pupils and spoken **feedback** instead of a score. In **values** it exercises **critical thinking**: the same situation, a different rule, a different judgement. In **learning strand** it corresponds to **branching** within the basic operating principles of artificial intelligence — one decision, several routes. If a school places this page in the digital education part of its **school development plan**, it sits within the policy scope of the Blueprint for Digital Education.
+The page can be read at three levels. In **learning and teaching** it is a lesson that carries a concept through play, using **tiered support** for the range of pupils and spoken **feedback** instead of a score. In **values** it exercises **critical thinking**: the same situation, a different rule, a different judgement, **timely and appropriate** because the lesson teaches an idea and so brings in no device, and **professional gatekeeping** because the teacher decides only who finished first and never judges a movement or records body data. In **learning strand** it corresponds to **branching** within the basic operating principles of artificial intelligence — one decision, several routes. If a school places this page in the digital education part of its **school development plan**, it sits within the policy scope of the Blueprint for Digital Education.
 
 ## Learning objectives
 
